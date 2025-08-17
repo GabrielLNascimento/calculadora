@@ -1,0 +1,17 @@
+h1 {
+    text-align: center;
+}
+
+.container-main {
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    text-align: center; 
+    background-color: #202020; 
+    width: 400px;
+    color: white;
+    padding: 20px;
+    margin: auto;
+    border-radius: 20px;
+}
